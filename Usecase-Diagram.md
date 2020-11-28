@@ -1,0 +1,1 @@
+![](https://github.com/Levvkubi/TaskAsisstant/blob/master/Usecase.jpg)
